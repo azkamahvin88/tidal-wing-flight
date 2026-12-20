@@ -1,6 +1,8 @@
 # TIDAL WING — Rescue over the Coral Atolls
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--flight--game--20261220--1200-e63946)](https://make.fun/bounty/best-flight-game-20261220-1200)
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/azkamahvin88/tidal-wing-flight/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/azkamahvin88/tidal-wing-flight/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
 
 Fly **TW-01**, a red-and-white rescue seaplane, over a bright coral archipelago:
 turquoise sea, sand-rimmed atolls, a stilt village, a striped lighthouse, sailboats,
